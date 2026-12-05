@@ -1,4 +1,4 @@
-last check (Tehran): 2026-12-05 15:18:39
-last check (UTC): 2026-12-05 11:48:39
+last check (Tehran): 2026-12-05 17:33:54
+last check (UTC): 2026-12-05 14:03:54
 status: OK
 products: 21
