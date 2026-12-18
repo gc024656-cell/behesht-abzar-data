@@ -1,4 +1,4 @@
-last check (Tehran): 2026-12-18 16:13:35
-last check (UTC): 2026-12-18 12:43:35
-status: FAIL no-tokens
+last check (Tehran): 2026-12-18 17:18:05
+last check (UTC): 2026-12-18 13:48:05
+status: OK
 products: 21
